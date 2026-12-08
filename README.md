@@ -1,7 +1,7 @@
 # Actable: report a problem
 
 This repo is where you report bugs and ask for help with [Actable](https://agentworks-labs.github.io/actable/)
-(`npx actable`), the tool that generates Siri, Android AppFunctions and MCP integrations from one `actable.yaml`.
+(`npx @actable/cli`), the tool that generates Siri, Android AppFunctions and MCP integrations from one `actable.yaml`.
 
 **[Open an issue](../../issues/new/choose)**
 
