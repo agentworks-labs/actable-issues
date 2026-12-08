@@ -15,7 +15,7 @@ body:
     id: version
     attributes:
       label: Versions
-      description: Output of `npx @actable/cli --version`, plus Node, OS, and device/OS version for Android or iOS.
+      description: Output of `npx @actablehq/cli --version`, plus Node, OS, and device/OS version for Android or iOS.
       placeholder: actable 0.1.0 · node 22.11 · Pixel 9 Android 16
     validations:
       required: true
